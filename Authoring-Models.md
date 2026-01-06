@@ -56,10 +56,10 @@ TODO: Trouble shooting steps (check logs and google for now)
 To upload files we will be using the web UI packaged with the Packer mod. To get the link as configured by your the server admin you can run the in game command ```/packer link```. Please note that this UI is work in progress at the time of writing. Elements may be located in different places.
 
 Upon opening the link in a web browser you will be prompted to enter a authentication code. You can get this by running ```/packer auth``` in game. Please note that upon logging out of the game all sessions and codes will expire.
-<img width="1348" height="276" alt="image" src="https://github.com/user-attachments/assets/7969612d-17d6-41cf-a156-d236af27af84" />
+<img width="674" height="138" alt="image" src="https://github.com/user-attachments/assets/7969612d-17d6-41cf-a156-d236af27af84" />
 
 Once you authenticate you will enter the "upload manager". On this page you will be able to upload and remove uploaded files.
-<img width="1348" height="564" alt="image" src="https://github.com/user-attachments/assets/985d0465-a0ca-42b8-9263-f04e159f647d" />
+<img width="674" height="282" alt="image" src="https://github.com/user-attachments/assets/985d0465-a0ca-42b8-9263-f04e159f647d" />
 
 To upload a model you will need to upload all three previously authored files. So to recap that will be a "item definition" located in the items directory. A model located in the models directory. And lastly the texture(s) located in the "textures/item" directory. 
 
